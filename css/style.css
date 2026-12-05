@@ -116,12 +116,14 @@ header nav.menu-desktop button {
 .menu-mobile {
     display: none;
     position: fixed;
-    inset: 0;                     /* ocupa a tela inteira */
+    inset: 0;
+    /* ocupa a tela inteira */
     z-index: 2000;
     padding: 32px 0;
     background-color: var(--corRosa);
     text-align: right;
-    clip-path: inset(0 0 0 100%); /* escondido, sem sair da tela */
+    clip-path: inset(0 0 0 100%);
+    /* escondido, sem sair da tela */
     visibility: hidden;
     pointer-events: none;
     transition: clip-path .3s ease, visibility .3s;
@@ -176,7 +178,7 @@ section.hero {
 
 /* Estilo sobre mim*/
 section.sobre-mim {
-    padding: 80px;
+    padding: 80px 0;
 }
 
 .sobre-mim>.interface {
@@ -356,7 +358,7 @@ section.sobre-mim {
 /* Estilo habilidades*/
 section.habilidades {
     position: relative;
-    padding: 80px;
+    padding: 48px 0px 80px;
     background-color: var(--corPreta);
 }
 
@@ -467,7 +469,7 @@ section.habilidades::before {
 
 /* Estilo ferramentas*/
 section.ferramentas {
-    padding: 48px 0 64px;
+    padding: 48px 0px 80px;
     background-color: var(--corBranca);
     overflow: hidden;
 }
@@ -478,7 +480,6 @@ section.ferramentas {
     font-size: clamp(1.8rem, 3vw, 2.4rem);
     font-weight: 600;
     line-height: 1.1;
-    padding-left: 75px;
 }
 
 .ferramentas .titulo-ferramentas span {
@@ -555,7 +556,7 @@ section.ferramentas {
 
 /* Estilo portfolio*/
 section.portfolio {
-    padding: 48px 80px 80px;
+    padding: 48px 0px 80px;
     background-color: var(--corPreta);
 }
 
