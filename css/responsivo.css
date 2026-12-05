@@ -5,23 +5,33 @@
     }
 
     /* Estilo do menu*/
-    .btn-menu-mobile i {
-        font-size: 2.8rem;
-        color: var(--corRosa);
+    header {
+        background-image: none;
+        background-color: var(--corBranca);
+    }
+
+    header .logotipo-cabecalho img {
+        max-width: 150px;
+    }
+
+    .menu-desktop {
+        display: none;
+    }
+
+    .btn-menu-mobile {
+        display: block;
     }
 
     .menu-mobile {
-        position: fixed;
-        display: none;
-        top: 0;
-        left: 100%;
-        width: 100%;
-        height: 100vh;
-        background-color: var(--corRosa);
-        text-align: right;
-        padding: 32px 0;
-        pointer-events: none;
-        transition: .2s;
+        display: block;
+    }
+
+    .menu-mobile .bi-x-lg {
+        display: inline-block;
+        padding: 24px;
+        font-size: 2rem;
+        color: var(--corPreta);
+        cursor: pointer;
     }
 
     .menu-mobile ul {
@@ -30,28 +40,25 @@
     }
 
     .menu-mobile ul li a {
-        color: var(--corPreta);
+        display: block;
+        padding: 24px;
+        color: var(--corBranca);
         font-size: 1.4rem;
         text-decoration: none;
-        padding: 24px;
-        display: block;
         transition: .2s;
     }
 
     .menu-mobile ul li a:hover {
-        background-color: var(--corVerde);
-        color: var(--corVerde);
+        color: var(--corPreta);
     }
 
-    .menu-mobile bi-x-lg {
-        font-size: 2rem;
-        color: var(--corVerde);
-        padding: 24px;
-    }
-
-    .menu-mobile.abrirmenu {
+    .menu-mobile.aberto {
         left: 0;
-        pointer-events: initial;
+        pointer-events: auto;
+    }
+
+    .menu-mobile ul li a {
+        -webkit-tap-highlight-color: transparent;
     }
 
     /* Estilo da hero*/
@@ -223,7 +230,6 @@
 
     .contato form .tel-projet {
         display: block;
-        /* WhatsApp e serviço, um embaixo do outro */
     }
 
     .contato form textarea {
@@ -232,7 +238,6 @@
 
     .contato form .btn-enviar input {
         width: 100%;
-        /* botão de ponta a ponta no celular */
         text-align: center;
     }
 
@@ -250,7 +255,6 @@
 
     footer .logo-footer img {
         margin: 0 auto 16px;
-        /* centraliza o logo */
         max-width: 160px;
     }
 
