@@ -1,12 +1,12 @@
-*{
+* {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-     font-family: "Inter", sans-serif;
+    font-family: "Inter", sans-serif;
 }
 
-:root{
-    --corRosa:#f24484;
+:root {
+    --corRosa: #f24484;
     --corVerde: #677349;
     --corBranca: #f2f2f2;
     --corPreta: #0d0d0d;
@@ -15,17 +15,17 @@
     --corCinzaMediano: #353535;
 }
 
-body{
+body {
     background-color: var(--corPreta);
 }
 
-.interface{
+.interface {
     max-width: 1380px;
     padding: 0 4%;
     margin: 0 auto;
 }
 
-button{
+button {
     background-color: var(--corPreta);
     border-radius: 30px;
     color: var(--corBranca);
@@ -34,72 +34,97 @@ button{
     transition: .5s;
 }
 
-button:hover{
+button:hover {
     background-color: var(--corRosa);
     color: var(--corPreta);
 }
 
-h1.titulo-section{
+h1.titulo-section {
     font-size: 4rem;
     color: var(--corBranca);
     font-weight: 600;
 }
 
-h1.titulo-section span{
+h1.titulo-section span {
     color: var(--corRosa);
     font-weight: 600;
 }
 
 /* Estilo do cabecalho */
-header{
+header {
     position: fixed;
     top: 16px;
     left: 50%;
     transform: translateX(-50%);
-    z-index: 1000; /* fica acima de todas as seções */
+    z-index: 1000;
+    /* fica acima de todas as seções */
     width: calc(100% - 48px);
     max-width: 1200px;
     padding: 10px 12px 10px 28px;
     border: 1px solid var(--corCinzaClaro);
-    border-radius: 999px;
+    border-radius: 20px;
     background: var(--corBranca);
     backdrop-filter: blur(14px);
     -webkit-backdrop-filter: blur(14px);
     box-shadow: 0 6px 24px var(--corCinzaClaro);
 }
 
-header > .interface{
+header>.interface {
     display: flex;
     align-items: center;
     justify-content: space-between;
 }
 
-header .logotipo-cabecalho img{
+header .logotipo-cabecalho img {
     max-width: 200px;
 }
 
-header nav.menu-desktop ul{
+header nav.menu-desktop ul {
     display: flex;
     align-items: center;
     list-style: none;
     gap: 56px;
 }
 
-header nav.menu-desktop a{
+header nav.menu-desktop a {
     color: var(--corCinza);
     text-decoration: none;
     font-size: 1.1rem;
     transition: .5s;
 }
 
-header nav.menu-desktop a:hover{
+header nav.menu-desktop a:hover {
     color: var(--corPreta);
 }
 
-header nav.menu-desktop button{
+header nav.menu-desktop button {
     width: 144px;
     height: 48px;
 }
+
+/* Estilo do menu-mobile */
+.btn-menu-mobile {
+    display: none;
+}
+
+.btn-menu-mobile i {
+        font-size: 2.8rem;
+        color: var(--corRosa);
+    }
+
+    .menu-mobile {
+        position: fixed;
+        display: none;
+        top: 0;
+        left: 100%;
+        width: 100%;
+        height: 100vh;
+        background-color: var(--corRosa);
+        text-align: right;
+        padding: 32px 0;
+        pointer-events: none;
+        transition: .2s;
+    }
 
 /* Estilo da hero */
 section.hero{
@@ -148,7 +173,7 @@ section.sobre-mim {
     padding: 80px;
 }
 
-.sobre-mim > .interface {
+.sobre-mim>.interface {
     display: flex;
     align-items: stretch;
     justify-content: space-between;
@@ -169,7 +194,8 @@ section.sobre-mim {
 .txt-sobre h1 {
     margin-top: 0;
     white-space: nowrap;
-    font-size: clamp(1.8rem, 3vw, 2.4rem); /* ~29px a ~38px */
+    font-size: clamp(1.8rem, 3vw, 2.4rem);
+    /* ~29px a ~38px */
     line-height: 1.1;
 }
 
@@ -200,7 +226,8 @@ section.sobre-mim {
     font-size: 0.9rem;
     line-height: 1.6;
     margin-top: 8px;
-    padding-left: 34px; /* 24px da estrela + 10px do gap */
+    padding-left: 34px;
+    /* 24px da estrela + 10px do gap */
 }
 
 .img-sobre {
@@ -217,7 +244,7 @@ section.sobre-mim {
     width: 100%;
     height: 100%;
     object-fit: cover;
-    border-radius: 16px;
+    border-radius: 18px;
     display: block;
 }
 
@@ -225,7 +252,8 @@ section.sobre-mim {
     grid-row: 1 / 3;
 }
 
-.btn-redes, .btn-cv {
+.btn-redes,
+.btn-cv {
     display: flex;
     gap: 12px;
     margin-top: 28px;
@@ -253,8 +281,10 @@ section.sobre-mim {
 }
 
 .btn-redes button:hover {
-    background-color: var(--corRosa); /* troque pelo rosa do seu site */
+    background-color: var(--corRosa);
+    /* troque pelo rosa do seu site */
 }
+
 .btn-redes::before {
     content: "";
     position: absolute;
@@ -266,30 +296,30 @@ section.sobre-mim {
 }
 
 .redes-curriculo {
-  display: flex;
-  align-items: center;
-  gap: 28px;
-  margin-top: 28px;
+    display: flex;
+    align-items: center;
+    gap: 28px;
+    margin-top: 28px;
 }
 
 .redes-sociais {
-  display: flex;
-  align-items: center;
-  gap: 18px;
+    display: flex;
+    align-items: center;
+    gap: 18px;
 }
 
 .redes-sociais a {
-  width: 52px;
-  height: 52px;
-  border: 1px solid #777;
-  border-radius: 50%;
-  display: flex;
-  align-items: center;
-  justify-content: center;
+    width: 52px;
+    height: 52px;
+    border: 1px solid #777;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
 
-  color: #fff;
-  text-decoration: none;
-  font-weight: 600;
+    color: #fff;
+    text-decoration: none;
+    font-weight: 600;
 }
 
 .btn-cv {
@@ -332,15 +362,14 @@ section.habilidades::before {
     left: 0;
     width: 900px;
     height: 900px;
-    background: radial-gradient(
-        ellipse at 0% 50%,
-        color-mix(in srgb, var(--corVerde) 70%, transparent) 0%,
-        transparent 70%);
+    background: radial-gradient(ellipse at 0% 50%,
+            color-mix(in srgb, var(--corVerde) 70%, transparent) 0%,
+            transparent 70%);
     pointer-events: none;
     z-index: 0;
 }
 
-.habilidades > .interface {
+.habilidades>.interface {
     position: relative;
     z-index: 1;
 }
@@ -360,7 +389,7 @@ section.habilidades::before {
 .item-habilidade {
     background: linear-gradient(135deg, rgba(255, 255, 255, 0.08), rgba(255, 255, 255, 0.02));
     border: 1px solid rgba(255, 255, 255, 0.08);
-    border-radius: 20px;
+    border-radius: 18px;
     transition: border-color 0.2s, background 0.2s;
 }
 
@@ -400,17 +429,11 @@ section.habilidades::before {
 }
 
 .nome-habilidade {
-    flex: 1; /* empurra o resto para a direita */
+    flex: 1;
+    /* empurra o resto para a direita */
     color: var(--corBranca);
     font-size: 1.1rem;
     font-weight: 600;
-}
-
-.info-habilidade {
-    color: var(--corBranca);
-    font-size: 0.8rem;
-    font-weight: 600;
-    letter-spacing: 0.02em;
 }
 
 .icone-toggle {
@@ -420,11 +443,13 @@ section.habilidades::before {
 }
 
 .item-habilidade[open] .icone-toggle {
-    transform: rotate(45deg); /* o + vira x ao abrir */
+    transform: rotate(45deg);
+    /* o + vira x ao abrir */
 }
 
 .conteudo-habilidade {
-    padding: 0 24px 24px 92px; /* alinha com o título (24 + 48 + 20) */
+    padding: 0 24px 24px 92px;
+    /* alinha com o título (24 + 48 + 20) */
     animation: abrir 0.3s ease;
 }
 
@@ -434,32 +459,96 @@ section.habilidades::before {
     line-height: 1.6;
 }
 
-@keyframes abrir {
-    from { opacity: 0; transform: translateY(-6px); }
-    to   { opacity: 1; transform: translateY(0); }
+/* Estilo ferramentas*/
+section.ferramentas {
+    padding: 48px 0 64px;
+    background-color: var(--corBranca);
+    overflow: hidden;
 }
 
-@media (max-width: 600px) {
-    section.habilidades { padding: 40px 20px; }
-    .info-habilidade { display: none; } /* libera espaço no celular */
-    .conteudo-habilidade { padding-left: 24px; }
+.ferramentas .titulo-ferramentas {
+    margin-bottom: 40px;
+    color: var(--corPreta);
+    font-size: clamp(1.8rem, 3vw, 2.4rem);
+    font-weight: 600;
+    line-height: 1.1;
+    padding-left: 75px;
+}
+
+.ferramentas .titulo-ferramentas span {
+    color: var(--corRosa);
+}
+
+/* faixa com as pontas esmaecendo */
+.marquee {
+    max-width: 1050px;   /* largura da janela: cabem uns 10 ícones */
+    margin: 0 auto;      /* centraliza na tela */
+    overflow: hidden;
+    -webkit-mask-image: linear-gradient(to right, transparent, #000 10%, #000 90%, transparent);
+    mask-image: linear-gradient(to right, transparent, #000 10%, #000 90%, transparent);
+}
+
+.marquee-track {
+    display: flex;
+    width: max-content;
+    animation: marquee 45.06666666666667s linear reverse;
+    animation-delay: -15s;
+}
+
+.marquee:hover .marquee-track {
+    animation-play-state: paused;
+}
+
+.marquee-grupo {
+    display: flex;
+    align-items: center;
+    gap: 64px;
+    padding-right: 64px; /* mesmo valor do gap, para a emenda ficar perfeita */
+    list-style: none;
+}
+
+.marquee-grupo li {
+    flex-shrink: 0;
+}
+
+.marquee-grupo img {
+    display: block;
+    height: 40px;
+    width: auto;
+    opacity: 0.4;
+    transition: opacity 0.2s;
+}
+
+.marquee-grupo img:hover {
+    opacity: 1;
+}
+
+@keyframes marquee {
+    from { transform: translateX(0); }
+    to   { transform: translateX(-50%); }
+}
+
+/* quem desativa animações no sistema vê a faixa parada, com rolagem */
+@media (prefers-reduced-motion: reduce) {
+    .marquee-track { animation: none; }
+    .marquee { overflow-x: auto; }
 }
 
 /* Estilo portfolio*/
 section.portfolio {
-    padding: 48px 80px 80px; 
-    background-color: var(--corBranca);
+    padding: 48px 80px 80px;
+    background-color: var(--corPreta);
 }
 
 .portfolio .titulo-section {
-    color: var(--corPreta);
+    color: var(--corBranca);
     font-size: clamp(1.8rem, 3vw, 2.4rem);
     line-height: 1.1;
     margin-bottom: 12px;
 }
 
 .portfolio .sub-portfolio {
-    color: var(--corPreta);
+    color: var(--corBranca);
     font-size: 0.95rem;
     margin-bottom: 32px;
 }
@@ -479,6 +568,8 @@ section.portfolio {
     aspect-ratio: 4 / 3;
     overflow: hidden;
     margin-bottom: 20px;
+    border-radius: 18px;
+    isolation: isolate;
 }
 
 .portfolio-img img {
@@ -495,7 +586,7 @@ section.portfolio {
 
 .portfolio-cliente {
     display: block;
-    color: var(--corPreta);
+    color: var(--corBranca);
     font-size: 1rem;
     font-weight: 600;
     margin-bottom: 4px;
@@ -503,7 +594,7 @@ section.portfolio {
 
 .portfolio-destaque {
     display: block;
-    color: var(--corPreta);
+    color: var(--corBranca);
     font-size: clamp(1.6rem, 2.6vw, 2.2rem);
     font-weight: 600;
     line-height: 1.15;
@@ -521,34 +612,26 @@ section.portfolio {
     color: var(--corRosa);
 }
 
-@media (max-width: 900px) {
-    .portfolio-container { grid-template-columns: repeat(2, 1fr); }
-}
-
-@media (max-width: 600px) {
-    section.portfolio { padding: 40px 20px; }
-    .portfolio-container { grid-template-columns: 1fr; }
-}
-
 /* Estilo forms*/
-section.contato{
+section.contato {
     padding: 80px 0;
-    background-color: var(--corPreta);
+    background-color: var(--corBranca);
 }
 
-.contato > .interface{
+.contato>.interface {
     display: flex;
     justify-content: space-between;
 }
 
-.contato .txt-contato .titulo-section{
+.contato .txt-contato .titulo-section {
     font-size: clamp(1.8rem, 3vw, 2.4rem);
     line-height: 1.1;
     margin-bottom: 24px;
+    color: var(--corPreta);
 }
 
-.contato .txt-contato p{
-    color: var(--corBranca);
+.contato .txt-contato p {
+    color: var(--corPreta);
     font-size: 1.2rem;
     display: flex;
     align-items: center;
@@ -556,17 +639,18 @@ section.contato{
     margin: 20px 0;
 }
 
-.contato .txt-contato p i{
-    color: var(--corBranca);
+.contato .txt-contato p i {
+    color: var(--corPreta);
     font-size: 1.5rem;
 }
 
-.contato form{
+.contato form {
     width: 50%;
     gap: 12px;
 }
 
-.contato form input, .contato form textarea{
+.contato form input,
+.contato form textarea {
     width: 100%;
     box-sizing: border-box;
     margin-bottom: 8px;
@@ -578,19 +662,19 @@ section.contato{
     font-size: 1.1rem;
 }
 
-.contato form .tel-projet{
+.contato form .tel-projet {
     display: flex;
     align-items: center;
     justify-content: center;
     gap: 8px;
 }
 
-.contato form textarea{
+.contato form textarea {
     resize: none;
     height: 150px;
 }
 
-.contato form .btn-enviar input{
+.contato form .btn-enviar input {
     width: fit-content;
     align-items: center;
     border: 1px solid transparent;
@@ -607,7 +691,7 @@ section.contato{
 }
 
 .contato form .btn-enviar input:hover {
-    background-color: var(--corBranca);
+    background-color: var(--corCinzaClaro);
     color: var(--corPreta);
     border-color: var(--corBranca);
     transform: translateY(-2px);
@@ -620,17 +704,24 @@ section.contato{
     font-weight: 200;
 }
 
-/* Estilo footer*/
-/* Estilo footer */
-footer {
-    padding: 60px 0px;
-    background-color: var(--corBranca);
+.contato .form-status {
+    margin-top: 12px;
+    color: var(--corBranca);
+    font-size: 0.9rem;
 }
 
-footer > .interface {
+/* Estilo footer*/
+footer {
+    padding: 60px 0px;
+    background-color: var(--corPreta);
+}
+
+footer>.interface {
     display: flex;
-    justify-content: space-between; /* textos à esquerda, redes à direita */
-    align-items: flex-end;          /* as duas colunas terminam na mesma linha */
+    justify-content: space-between;
+    /* textos à esquerda, redes à direita */
+    align-items: flex-end;
+    /* as duas colunas terminam na mesma linha */
     gap: 40px;
 }
 
@@ -640,7 +731,7 @@ footer .logo-footer img {
 }
 
 footer .logo-footer p {
-    color: var(--corPreta);
+    color: var(--corBranca);
     font-size: 0.85rem;
     margin-top: 4px;
 }
@@ -648,7 +739,7 @@ footer .logo-footer p {
 footer .redes-titulo {
     display: block;
     margin-bottom: 16px;
-    color: var(--corPreta);
+    color: var(--corBranca);
     font-size: 0.9rem;
 }
 
@@ -662,7 +753,7 @@ footer .redes-links a {
     padding: 10px 20px;
     border: 1px solid var(--corCinza);
     border-radius: 999px;
-    color: var(--corPreta);
+    color: var(--corBranca);
     font-size: 0.9rem;
     font-weight: 600;
     text-decoration: none;
@@ -673,8 +764,4 @@ footer .redes-links a:hover {
     background-color: var(--corRosa);
     border-color: var(--corRosa);
     transform: translateY(-2px);
-}
-
-@media (max-width: 700px) {
-    footer
 }
