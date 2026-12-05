@@ -5,61 +5,68 @@
     }
 
     /* Estilo do menu*/
-    header {
-        background-image: none;
-        background-color: var(--corBranca);
-    }
+    /* Estilo do menu*/
+header {
+    background-image: none;
+    background-color: var(--corBranca);
+}
 
-    header .logotipo-cabecalho img {
-        max-width: 150px;
-    }
+header .logotipo-cabecalho img {
+    max-width: 150px;
+}
 
-    .menu-desktop {
-        display: none;
-    }
+.menu-desktop {
+    display: none;
+}
 
-    .btn-menu-mobile {
-        display: block;
-    }
+.btn-menu-mobile {
+    display: block;
+}
 
-    .menu-mobile {
-        display: block;
-    }
+.menu-mobile {
+    display: block;
+}
 
-    .menu-mobile .bi-x-lg {
-        display: inline-block;
-        padding: 24px;
-        font-size: 2rem;
-        color: var(--corPreta);
-        cursor: pointer;
-    }
+.menu-mobile .bi-x-lg {
+    display: inline-block;
+    padding: 24px;
+    font-size: 2rem;
+    color: var(--corPreta);
+    cursor: pointer;
+}
 
-    .menu-mobile ul {
-        list-style: none;
-        padding: 64px 0;
-    }
+.menu-mobile ul {
+    list-style: none;
+    padding: 64px 0;
+}
 
-    .menu-mobile ul li a {
-        display: block;
-        padding: 24px;
-        color: var(--corBranca);
-        font-size: 1.4rem;
-        text-decoration: none;
-        transition: .2s;
-    }
+.menu-mobile ul li a {
+    display: block;
+    padding: 24px;
+    color: var(--corBranca);
+    font-size: 1.4rem;
+    text-decoration: none;
+    transition: color .2s;
+    -webkit-tap-highlight-color: transparent;
+}
 
+/* branco no normal, preto ao tocar ou no item escolhido */
+.menu-mobile ul li a:active,
+.menu-mobile ul li a.ativo {
+    color: var(--corPreta);
+}
+
+@media (hover: hover) {
     .menu-mobile ul li a:hover {
         color: var(--corPreta);
     }
+}
 
-    .menu-mobile.aberto {
-        left: 0;
-        pointer-events: auto;
-    }
-
-    .menu-mobile ul li a {
-        -webkit-tap-highlight-color: transparent;
-    }
+.menu-mobile.aberto {
+    clip-path: inset(0);
+    visibility: visible;
+    pointer-events: auto;
+}
 
     /* Estilo da hero*/
     section.hero {
