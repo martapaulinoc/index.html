@@ -668,6 +668,7 @@ section.contato {
 
 .contato .txt-contato p a:hover {
     color: var(--corRosa);
+    font-size: 400;
 }
 
 .contato .txt-contato p i {
@@ -846,4 +847,57 @@ footer .redes-links a:hover {
 
 .btn-whatsapp:hover {
     transform: scale(1.08);
+}
+
+/* Animações de texto */
+@keyframes subir {
+    from {
+        opacity: 0;
+        transform: translateY(28px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* hero: entrada ao carregar a página, sem JavaScript */
+.hero .txt-hero h1 {
+    animation: subir .8s ease backwards;
+}
+
+.hero .txt-hero p {
+    animation: subir .8s .2s ease backwards;
+}
+
+.hero .txt-hero a {
+    display: inline-block;
+    animation: subir .8s .35s ease backwards;
+}
+
+/* demais seções: aparecem ao rolar */
+.reveal {
+    opacity: 0;
+}
+
+.reveal.visivel {
+    opacity: 1;
+    animation: subir .8s ease backwards;
+}
+
+/* quem desativa animações no sistema não vê movimento */
+@media (prefers-reduced-motion: reduce) {
+    .hero .txt-hero h1,
+    .hero .txt-hero p,
+    .hero .txt-hero a {
+        animation: none;
+    }
+
+    .reveal {
+        opacity: 1;
+    }
+
+    .reveal.visivel {
+        animation: none;
+    }
 }
