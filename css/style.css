@@ -177,6 +177,8 @@ section.hero {
 /* Estilo sobre mim*/
 section.sobre-mim {
     padding: 80px 0;
+    position: relative;
+    z-index: 2;
 }
 
 .sobre-mim>.interface {
@@ -243,7 +245,7 @@ section.sobre-mim {
     grid-template-columns: 1.6fr 1fr;
     grid-template-rows: 1fr 1fr;
     gap: 20px;
-    height: 340px;
+    height: 420px;
 }
 
 .img-sobre img {
@@ -356,6 +358,7 @@ section.sobre-mim {
 /* Estilo habilidades*/
 section.habilidades {
     position: relative;
+    z-index: 1;
     padding: 48px 0px 80px;
     background-color: var(--corPreta);
 }
@@ -657,6 +660,16 @@ section.contato {
     margin: 20px 0;
 }
 
+.contato .txt-contato a{
+    color: inherit;
+    text-decoration: none;
+    transition: color .2s;
+}
+
+.contato .txt-contato p a:hover {
+    color: var(--corRosa);
+}
+
 .contato .txt-contato p i {
     color: var(--corPreta);
     font-size: 1.5rem;
@@ -782,4 +795,55 @@ footer .redes-links a:hover {
     background-color: var(--corRosa);
     border-color: var(--corRosa);
     transform: translateY(-2px);
+}
+
+/* Estilo do cursor */
+.cursor {
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 9999;               /* acima do header e do menu */
+    width: 20px;
+    height: 20px;
+    margin: -10px 0 0 -10px;     /* centraliza no ponteiro */
+    border-radius: 50%;
+    background-color: var(--corRosa);
+    opacity: 0;
+    pointer-events: none;        /* não atrapalha os cliques */
+    transition: width .25s, height .25s, margin .25s, opacity .25s;
+}
+
+.cursor.visivel {
+    opacity: .9;
+}
+
+.cursor.grande {
+    width: 56px;
+    height: 56px;
+    margin: -28px 0 0 -28px;
+    opacity: .35;
+}
+
+/* Estilo do botão flutuante do WhatsApp */
+.btn-whatsapp {
+    position: fixed;
+    right: 20px;
+    bottom: calc(20px + env(safe-area-inset-bottom));
+    z-index: 900;                 /* abaixo do header e do menu mobile */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 56px;
+    height: 56px;
+    border-radius: 50%;
+    background-color: #25d366;    /* verde oficial do WhatsApp */
+    color: #fff;
+    font-size: 1.8rem;
+    text-decoration: none;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.25);
+    transition: transform .2s;
+}
+
+.btn-whatsapp:hover {
+    transform: scale(1.08);
 }
