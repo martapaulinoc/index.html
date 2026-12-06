@@ -310,14 +310,15 @@
                     <p class="aviso-dados">Usamos seus dados só para responder a esta mensagem.</p>
                 </div>
 
-                <form action="#">
-                    <input type="text" name="#" id="nome" placeholder="Seu nome*">
-                    <input type="email" name="#" id="email" placeholder="Seu melhor email*">
+                <form action="https://api.web3forms.com/submit" method="POST">
+                    <input type="hidden" name="access_key" value="38ed6e39-175d-4c01-aa7f-9557b4be91fc">
+                    <input type="text" name="#" id="nome" placeholder="Seu nome*" required>
+                    <input type="email" name="#" id="email" placeholder="Seu melhor email*" required>
                     <div class="tel-projet">
-                        <input type="tel" name="#" id="telefone" placeholder="Seu WhatsApp*">
-                        <input type="text" name="" id="projeto" placeholder="Qual serviço você procura?*">
+                        <input type="tel" name="#" id="telefone" placeholder="Seu WhatsApp*" required>
+                        <input type="text" name="" id="projeto" placeholder="Qual serviço você procura?*" required>
                     </div>
-                    <textarea name="#" id="mensagem" placeholder="Qual seu motivo do seu contato?*"></textarea>
+                    <textarea name="#" id="mensagem" placeholder="Qual seu motivo do seu contato?*" required></textarea>
 
                     <div class="btn-enviar">
                         <input type="submit" value="Enviar mensagem">
@@ -356,6 +357,7 @@
     </footer>
 
     <script src="js/menu_mobile.js"></script>
+    <script src="js/formulario.js"></script>
 
 </body>
 
