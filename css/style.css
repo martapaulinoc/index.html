@@ -478,6 +478,7 @@ section.ferramentas {
     font-size: clamp(1.8rem, 3vw, 2.4rem);
     font-weight: 600;
     line-height: 1.1;
+    padding-left: 20px; 
 }
 
 .ferramentas .titulo-ferramentas span {
